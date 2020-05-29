@@ -1,1 +1,1 @@
-Welcome to the sk2020_5K wiki!
+5KのWikiへようこそ！
