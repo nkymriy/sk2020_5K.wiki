@@ -1,3 +1,5 @@
+(メモなので多分どっかでつまります・・)
+
 ## HTTPS(HTTP over TLS)の対応
 Let's Encryptを使ってHTTPS通信が出来る用に設定する。
 1.証明書の発行
