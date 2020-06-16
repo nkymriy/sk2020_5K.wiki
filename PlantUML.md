@@ -18,8 +18,8 @@ class User{
 }
 ```
 
-↓umlを指定したコードブロック
-```uml
+↓`@startuml`と`@enduml`を記述したコードブロック
+```
 @startuml
 class User{
   boolean valid_email?(String:email)
