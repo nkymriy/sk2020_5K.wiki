@@ -18,7 +18,7 @@ class User{
 }
 ```
 
-↓`@startuml`と`@enduml`を記述したコードブロック
+↓`@startuml`と`@enduml`を記述したコードブロック（先述の拡張機能を入れている場合は画像で表示される）
 ```
 @startuml
 class User{
