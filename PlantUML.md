@@ -8,7 +8,7 @@ PlantUMLとは？
 また、コードブロックで最初に`@startuml`を、最後に`@enduml`を指定してplantUMLの記法で書くと図を表示してくれる拡張機能があるのでそれを用いる前提でドキュメントを作ると楽かもしれない。([リンク](https://chrome.google.com/webstore/detail/pegmatite/jegkfbnfbfnohncpcfcimepibmhlkldo/related))
 
 ### クラス図
-こんな感じでコードを書くような感覚で記述できる。
+こんな感じでコードを書くような感覚で記述できる。  
 ↓通常のコードブロック
 ```
 class User{
