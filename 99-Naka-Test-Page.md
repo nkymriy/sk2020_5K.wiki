@@ -1,6 +1,9 @@
 Naka Test Page desu.
 
 ```python
-a = 'test'
-echo a
+hoge = input()
+
+if hoge == "test"{
+print("hoge")
+}
 ```
