@@ -1,6 +1,6 @@
 Naka Test Page desu.
 
-`python
+```python
 a = 'test'
 echo a
-`
+```
