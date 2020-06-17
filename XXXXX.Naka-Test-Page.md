@@ -10,6 +10,9 @@ print("hoge")
 
 参考URL:
 
+Ruby on Railsガイド
+https://railsguides.jp/
+
 テーブルの命名規則
 https://www.gixo.jp/blog/12383/
 
